@@ -1,0 +1,1 @@
+Nothing should be ignored in this case, as only a single Python source file was added without any build artifacts, dependencies, or temporary files.
